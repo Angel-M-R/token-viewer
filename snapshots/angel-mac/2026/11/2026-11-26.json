@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 2,
+  "machine": "angel-mac",
+  "date": "2026-11-26",
+  "generatedAt": "2026-12-01T09:01:16.628Z",
+  "usage": [
+    {
+      "agent": "claude",
+      "provider": "anthropic",
+      "model": "claude-fable-5-2",
+      "requests": 11,
+      "inputTokens": 22,
+      "outputTokens": 9937,
+      "reasoningTokens": 0,
+      "cacheReadTokens": 880154,
+      "cacheWriteTokens": 89760,
+      "estimatedCost": 1.4712868000000001,
+      "billedCost": 0,
+      "unpricedRequests": 0
+    },
+    {
+      "agent": "claude",
+      "provider": "anthropic",
+      "model": "claude-opus-5-5",
+      "requests": 22,
+      "inputTokens": 48,
+      "outputTokens": 12488,
+      "reasoningTokens": 0,
+      "cacheReadTokens": 1443688,
+      "cacheWriteTokens": 157267,
+      "estimatedCost": 1.3250245999999997,
+      "billedCost": 0,
+      "unpricedRequests": 0
+    },
+    {
+      "agent": "codex",
+      "provider": "openai",
+      "model": "gpt-6.2-astra",
+      "requests": 10,
+      "inputTokens": 48441,
+      "outputTokens": 2178,
+      "reasoningTokens": 0,
+      "cacheReadTokens": 350592,
+      "cacheWriteTokens": 0,
+      "estimatedCost": 0.6148847999999999,
+      "billedCost": 0,
+      "unpricedRequests": 0
+    },
+    {
+      "agent": "codex",
+      "provider": "openai",
+      "model": "gpt-6.2-sol",
+      "requests": 53,
+      "inputTokens": 244858,
+      "outputTokens": 14631,
+      "reasoningTokens": 7503,
+      "cacheReadTokens": 7455232,
+      "cacheWriteTokens": 0,
+      "estimatedCost": 1.8669321999999997,
+      "billedCost": 0,
+      "unpricedRequests": 0
+    }
+  ],
+  "quotaSamples": [],
+  "totals": {
+    "requests": 96,
+    "inputTokens": 293369,
+    "outputTokens": 39234,
+    "reasoningTokens": 7503,
+    "cacheReadTokens": 10129666,
+    "cacheWriteTokens": 247027,
+    "estimatedCost": 5.278128399999999,
+    "billedCost": 0,
+    "unpricedRequests": 0
+  }
+}
