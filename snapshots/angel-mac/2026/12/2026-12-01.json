@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "machine": "angel-mac",
   "date": "2026-12-01",
-  "generatedAt": "2026-12-01T09:01:16.628Z",
+  "generatedAt": "2026-12-02T10:35:24.140Z",
   "usage": [
     {
       "agent": "claude",
@@ -36,13 +36,13 @@
       "agent": "claude",
       "provider": "anthropic",
       "model": "claude-opus-5-5",
-      "requests": 326,
-      "inputTokens": 696,
-      "outputTokens": 349344,
+      "requests": 342,
+      "inputTokens": 730,
+      "outputTokens": 364389,
       "reasoningTokens": 0,
-      "cacheReadTokens": 53280212,
-      "cacheWriteTokens": 1232944,
-      "estimatedCost": 23.810426400000015,
+      "cacheReadTokens": 60534896,
+      "cacheWriteTokens": 1277373,
+      "estimatedCost": 25.784544200000017,
       "billedCost": 0,
       "unpricedRequests": 0
     },
@@ -77,13 +77,13 @@
   ],
   "quotaSamples": [],
   "totals": {
-    "requests": 843,
-    "inputTokens": 1467043,
-    "outputTokens": 540325,
+    "requests": 859,
+    "inputTokens": 1467077,
+    "outputTokens": 555370,
     "reasoningTokens": 80274,
-    "cacheReadTokens": 114192873,
-    "cacheWriteTokens": 1449007,
-    "estimatedCost": 39.08773840500001,
+    "cacheReadTokens": 121447557,
+    "cacheWriteTokens": 1493436,
+    "estimatedCost": 41.06185620500001,
     "billedCost": 0,
     "unpricedRequests": 0
   }
