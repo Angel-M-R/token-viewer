@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 2,
+  "machine": "angel-mac",
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-05T02:26:27.401Z",
+  "usage": [
+    {
+      "agent": "claude",
+      "provider": "anthropic",
+      "model": "claude-haiku-5-5",
+      "requests": 2,
+      "inputTokens": 4,
+      "outputTokens": 713,
+      "reasoningTokens": 0,
+      "cacheReadTokens": 3529,
+      "cacheWriteTokens": 5114,
+      "estimatedCost": 0.00103144,
+      "billedCost": 0,
+      "unpricedRequests": 0
+    },
+    {
+      "agent": "claude",
+      "provider": "anthropic",
+      "model": "claude-opus-5-5",
+      "requests": 123,
+      "inputTokens": 268,
+      "outputTokens": 106900,
+      "reasoningTokens": 0,
+      "cacheReadTokens": 11737803,
+      "cacheWriteTokens": 620546,
+      "estimatedCost": 7.589362600000001,
+      "billedCost": 0,
+      "unpricedRequests": 0
+    },
+    {
+      "agent": "codex",
+      "provider": "openai",
+      "model": "gpt-6.1-sol",
+      "requests": 1,
+      "inputTokens": 19731,
+      "outputTokens": 16,
+      "reasoningTokens": 46,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "estimatedCost": 0.040082,
+      "billedCost": 0,
+      "unpricedRequests": 0
+    },
+    {
+      "agent": "codex",
+      "provider": "openai",
+      "model": "gpt-6.2-astra",
+      "requests": 36,
+      "inputTokens": 174434,
+      "outputTokens": 15244,
+      "reasoningTokens": 398,
+      "cacheReadTokens": 2646144,
+      "cacheWriteTokens": 0,
+      "estimatedCost": 3.079609599999999,
+      "billedCost": 0,
+      "unpricedRequests": 0
+    },
+    {
+      "agent": "codex",
+      "provider": "openai",
+      "model": "gpt-6.2-sol",
+      "requests": 448,
+      "inputTokens": 1624063,
+      "outputTokens": 95237,
+      "reasoningTokens": 81404,
+      "cacheReadTokens": 124350592,
+      "cacheWriteTokens": 0,
+      "estimatedCost": 31.71785080000001,
+      "billedCost": 0,
+      "unpricedRequests": 0
+    }
+  ],
+  "quotaSamples": [],
+  "totals": {
+    "requests": 610,
+    "inputTokens": 1818500,
+    "outputTokens": 218110,
+    "reasoningTokens": 81848,
+    "cacheReadTokens": 138738068,
+    "cacheWriteTokens": 625660,
+    "estimatedCost": 42.42793644000001,
+    "billedCost": 0,
+    "unpricedRequests": 0
+  }
+}

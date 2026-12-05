@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "machine": "angel-mac",
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-05T02:26:27.401Z",
+  "usage": [
+    {
+      "agent": "claude",
+      "provider": "anthropic",
+      "model": "claude-opus-5-5",
+      "requests": 351,
+      "inputTokens": 730,
+      "outputTokens": 275129,
+      "reasoningTokens": 0,
+      "cacheReadTokens": 72940421,
+      "cacheWriteTokens": 777491,
+      "estimatedCost": 23.98103919999999,
+      "billedCost": 0,
+      "unpricedRequests": 0
+    },
+    {
+      "agent": "codex",
+      "provider": "openai",
+      "model": "gpt-6.2-sol",
+      "requests": 840,
+      "inputTokens": 2178994,
+      "outputTokens": 231973,
+      "reasoningTokens": 118655,
+      "cacheReadTokens": 158510208,
+      "cacheWriteTokens": 0,
+      "estimatedCost": 38.39123800000002,
+      "billedCost": 0,
+      "unpricedRequests": 0
+    }
+  ],
+  "quotaSamples": [],
+  "totals": {
+    "requests": 1191,
+    "inputTokens": 2179724,
+    "outputTokens": 507102,
+    "reasoningTokens": 118655,
+    "cacheReadTokens": 231450629,
+    "cacheWriteTokens": 777491,
+    "estimatedCost": 62.37227720000001,
+    "billedCost": 0,
+    "unpricedRequests": 0
+  }
+}
