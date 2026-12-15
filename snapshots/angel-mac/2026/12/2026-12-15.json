@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "machine": "angel-mac",
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-15T02:00:37.287Z",
+  "usage": [
+    {
+      "agent": "claude",
+      "provider": "anthropic",
+      "model": "claude-fable-5-2",
+      "requests": 108,
+      "inputTokens": 216,
+      "outputTokens": 146098,
+      "reasoningTokens": 0,
+      "cacheReadTokens": 24657821,
+      "cacheWriteTokens": 335686,
+      "estimatedCost": 14.1340722,
+      "billedCost": 0,
+      "unpricedRequests": 0
+    },
+    {
+      "agent": "claude",
+      "provider": "anthropic",
+      "model": "claude-opus-5-5",
+      "requests": 2,
+      "inputTokens": 4,
+      "outputTokens": 521,
+      "reasoningTokens": 0,
+      "cacheReadTokens": 82889,
+      "cacheWriteTokens": 41452,
+      "estimatedCost": 0.23427380000000003,
+      "billedCost": 0,
+      "unpricedRequests": 0
+    }
+  ],
+  "quotaSamples": [],
+  "totals": {
+    "requests": 110,
+    "inputTokens": 220,
+    "outputTokens": 146619,
+    "reasoningTokens": 0,
+    "cacheReadTokens": 24740710,
+    "cacheWriteTokens": 377138,
+    "estimatedCost": 14.368346,
+    "billedCost": 0,
+    "unpricedRequests": 0
+  }
+}
